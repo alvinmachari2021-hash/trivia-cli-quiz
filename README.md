@@ -9,8 +9,12 @@ A command-line trivia game built with JavaScript.
 - Final score summary
 
 ## How to Run
+
 1. Install Node.js
-2. Clone or download this repo
+2. Clone this repo:
+   ```bash
+   git clone https://github.com/alvinmachari2021-hash/trivia-cli-quiz.git
+
 3. Run `npm start`
 
 ## Author
