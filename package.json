@@ -1,0 +1,12 @@
+{
+  "name": "trivia-cli",
+  "version": "1.0.0",
+  "description": "CLI Trivia Game",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Alvin Macharia Ndichu",
+  "license": "ISC"
+}
